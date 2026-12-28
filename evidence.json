@@ -1,0 +1,183 @@
+{
+  "network": "Studionet",
+  "address": "0x886a7844c6019E360b2C4a25593fBEBeAbb3e7A2",
+  "key": "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7/1",
+  "deployment": {
+    "hash": "0xa6c6d7145f5e7ef9cdadb9b19a31a94368e8030288a9876e6f94355dc2ab48dd",
+    "status": "FINALIZED",
+    "result": "FINISHED_WITH_RETURN",
+    "sender": "0xED3F9F3ec68b7da37ce6363DEf12583A17E51FB7"
+  },
+  "steps": [
+    {
+      "fn": "set_table",
+      "args": [
+        1,
+        "Leftover roasted carrot and cumin rice",
+        5
+      ],
+      "sender": "0xED3F9F3ec68b7da37ce6363DEf12583A17E51FB7",
+      "hash": "0xa9a27e2ed859ede6494875c8b8b53ddb7fc31451db4966bab6c295de99573435",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "nodes": [
+          {
+            "dish": "Leftover roasted carrot and cumin rice",
+            "left": 5,
+            "author": "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7",
+            "parent": -1,
+            "method": "ROOT"
+          }
+        ],
+        "credit": {},
+        "served": 0
+      }
+    },
+    {
+      "fn": "remix",
+      "args": [
+        "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7/1",
+        0,
+        0,
+        3,
+        "I blended the leftover carrot and cumin rice with broth into a thick soup for the next cook."
+      ],
+      "sender": "0x3832989de766544ef28b7766573c478557B9Eb4b",
+      "hash": "0x089a165dd2c43b9781c2b671d3312616128f451a8a99b0626d17a24f84956de5",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "nodes": [
+          {
+            "dish": "Leftover roasted carrot and cumin rice",
+            "left": 2,
+            "author": "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7",
+            "parent": -1,
+            "method": "ROOT"
+          },
+          {
+            "dish": "I blended the leftover carrot and cumin rice with broth into a thick soup for the next cook.",
+            "author": "0x3832989de766544ef28b7766573c478557b9eb4b",
+            "parent": 0,
+            "method": "BLEND",
+            "taken": 3,
+            "left": 3
+          }
+        ],
+        "credit": {},
+        "served": 0
+      }
+    },
+    {
+      "fn": "remix",
+      "args": [
+        "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7/1",
+        1,
+        1,
+        3,
+        "I used the entire thick carrot rice soup to fill hollow bread rolls and served them for eating immediately."
+      ],
+      "sender": "0xfbD6baCf72805033cc8e0847766bF18dF69Ef703",
+      "hash": "0x2ef162fb75b05f460e27858731e1808d8ee72253c4b0dbbb1ba6a1e0f00a8c70",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "nodes": [
+          {
+            "dish": "Leftover roasted carrot and cumin rice",
+            "left": 2,
+            "author": "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7",
+            "parent": -1,
+            "method": "ROOT"
+          },
+          {
+            "dish": "I blended the leftover carrot and cumin rice with broth into a thick soup for the next cook.",
+            "author": "0x3832989de766544ef28b7766573c478557b9eb4b",
+            "parent": 0,
+            "method": "BLEND",
+            "taken": 3,
+            "left": 0
+          },
+          {
+            "dish": "I used the entire thick carrot rice soup to fill hollow bread rolls and served them for eating immediately.",
+            "author": "0xfbd6bacf72805033cc8e0847766bf18df69ef703",
+            "parent": 1,
+            "method": "FILL",
+            "taken": 3,
+            "left": 0
+          }
+        ],
+        "credit": {
+          "0x3832989de766544ef28b7766573c478557b9eb4b": 3,
+          "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7": 3,
+          "0xfbd6bacf72805033cc8e0847766bf18df69ef703": 3
+        },
+        "served": 3
+      }
+    },
+    {
+      "fn": "remix",
+      "args": [
+        "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7/1",
+        2,
+        0,
+        2,
+        "I bound the remaining carrot cumin rice with eggs into patties and served them to diners immediately."
+      ],
+      "sender": "0x7f175590Bd0B2bc8C55A95f55328140a6B0e4cB1",
+      "hash": "0x4fa3ba5c92622b4f2c6601aefde8f7c274ed3ad3e573ab03edc676a40890361b",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "nodes": [
+          {
+            "dish": "Leftover roasted carrot and cumin rice",
+            "left": 0,
+            "author": "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7",
+            "parent": -1,
+            "method": "ROOT"
+          },
+          {
+            "dish": "I blended the leftover carrot and cumin rice with broth into a thick soup for the next cook.",
+            "author": "0x3832989de766544ef28b7766573c478557b9eb4b",
+            "parent": 0,
+            "method": "BLEND",
+            "taken": 3,
+            "left": 0
+          },
+          {
+            "dish": "I used the entire thick carrot rice soup to fill hollow bread rolls and served them for eating immediately.",
+            "author": "0xfbd6bacf72805033cc8e0847766bf18df69ef703",
+            "parent": 1,
+            "method": "FILL",
+            "taken": 3,
+            "left": 0
+          },
+          {
+            "dish": "I bound the remaining carrot cumin rice with eggs into patties and served them to diners immediately.",
+            "author": "0x7f175590bd0b2bc8c55a95f55328140a6b0e4cb1",
+            "parent": 0,
+            "method": "BIND",
+            "taken": 2,
+            "left": 0
+          }
+        ],
+        "credit": {
+          "0x3832989de766544ef28b7766573c478557b9eb4b": 3,
+          "0xed3f9f3ec68b7da37ce6363def12583a17e51fb7": 5,
+          "0xfbd6bacf72805033cc8e0847766bf18df69ef703": 3,
+          "0x7f175590bd0b2bc8c55a95f55328140a6b0e4cb1": 2
+        },
+        "served": 5
+      }
+    }
+  ],
+  "browser": {
+    "hash": "0x6e4f0403ace6af35235a00b8c1df3f73448d0623c9833b21800086970276bcff",
+    "key": "0xb4043ce28a0786e7e8187a9dff6ab69af4cc7bb5/5534",
+    "status": "FINALIZED",
+    "result": "FINISHED_WITH_RETURN",
+    "sender": "0xB4043cE28A0786e7e8187A9DfF6AB69AF4Cc7bb5"
+  }
+}
