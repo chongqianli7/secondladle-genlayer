@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Second Ladle • GenLayer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <b>Second Ladle ✳</b><small>THE COMMUNITY COOKBOOK</small
+      ><select id="role" aria-label="Cook">
+        <option>Cook A</option>
+        <option>Cook B</option>
+        <option>Cook C</option>
+      </select>
+    </header>
+    <section class="cover">
+      <div>
+        <h1>One dish,<br /><em>another life.</em></h1>
+        <p>
+          Turn a neighbor’s leftovers into something new. Pass it along or serve
+          the table to credit everyone on that branch.
+        </p>
+      </div>
+      <svg
+        viewBox="0 0 420 260"
+        role="img"
+        aria-label="Illustration of a tomato and herb soup in a striped ceramic bowl"
+      >
+        <ellipse cx="210" cy="223" rx="161" ry="18" fill="#d2ba8c" />
+        <g transform="rotate(-9 210 135)">
+          <path fill="#e64b25" d="M51 103Q72 265 260 222Q334 203 361 103Z" />
+          <path
+            d="M95 129Q113 204 164 224M150 141L183 224M208 140V226M262 145L238 222M318 130Q301 181 269 210"
+            fill="none"
+            stroke="#ffdc90"
+            stroke-width="14"
+          />
+          <ellipse
+            cx="206"
+            cy="102"
+            rx="155"
+            ry="62"
+            fill="#ffdf99"
+            stroke="#b73b20"
+            stroke-width="5"
+          />
+          <ellipse cx="206" cy="108" rx="140" ry="49" fill="#f86628" />
+          <path
+            d="M110 107Q161 69 264 105T228 139Q140 144 178 112T240 122"
+            stroke="#ffeeb0"
+            stroke-width="9"
+            fill="none"
+          />
+          <path
+            fill="#26533a"
+            d="M205 107Q129 108 142 60Q201 61 205 107Q205 46 259 52Q253 102 205 107"
+          />
+          <path
+            stroke="#263d32"
+            stroke-linecap="round"
+            stroke-width="18"
+            d="M287 101L391 23"
+          />
+        </g>
+        <path
+          fill="#e7471b"
+          d="M60 12L65 37L90 42L65 47L60 72L55 47L30 42L55 37Z"
+        />
+      </svg>
+      <div class="stamp">
+        <b id="served">–</b>served<br /><b id="left">–</b>left
+      </div>
+    </section>
+    <details>
+      <summary>＋ Start a table</summary>
+      <div class="row">
+        <label>Table <input id="num" type="number" /></label
+        ><input
+          id="dish"
+          aria-label="Dish"
+          placeholder="What’s left from dinner?"
+          maxlength="140"
+        /><label>Portions <input id="size" type="number" value="4" /></label
+        ><button id="create">Set table</button>
+      </div>
+    </details>
+    <main>
+      <div>
+        <h2>From the kitchen</h2>
+        <div id="tree"></div>
+        <div id="credit"></div>
+      </div>
+      <aside>
+        <small>RECIPE SLIP &nbsp; / &nbsp; STUDIONET</small>
+        <h2>Your turn</h2>
+        <p id="hint"></p>
+        <select id="parent" aria-label="Source"></select
+        ><label
+          >Portions to use <input id="take" value="1" type="number" /></label
+        ><textarea
+          id="line"
+          maxlength="360"
+          rows="4"
+          aria-label="Recipe"
+          placeholder="I blended the leftover rice with stock into a soup and served it immediately."
+        ></textarea
+        ><button id="act">Add to the cookbook →</button>
+        <p>
+          Change the form. Avoid repeating a technique on this branch. Say
+          explicitly if serving now.
+        </p>
+        <small id="wallet"></small>
+      </aside>
+    </main>
+    <div class="row">
+      <input aria-label="Public record key" id="key" /><button id="load">
+        Load / refresh</button
+      ><button id="example">Live example</button>
+    </div>
+    <button hidden id="forget">Stop tracking</button
+    ><output id="status" aria-live="polite"></output><output id="hash"></output
+    ><button hidden id="resume">Check transaction</button>
+    <footer>
+      GENLAYER STUDIONET · 0x886a7844c6019E360b2C4a25593fBEBeAbb3e7A2<br />Disposable
+      tab wallets • closes with this tab • public test data only • never send
+      funds. Share the URL after a write.
+    </footer>
+    <script type="module" src="dist/app.js"></script>
+  </body>
+</html>
